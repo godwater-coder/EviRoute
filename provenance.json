@@ -1,0 +1,368 @@
+{
+  "batch": "main_baselines_20261127_v5",
+  "archive_sha256": "d046cd4683d8e285787b01cee7ab2e6b866864ade4a796d4d6ae648f97731cbd",
+  "units": [
+    {
+      "key": "EviRoute",
+      "domain": "battery",
+      "method": "EviRoute",
+      "round": 1,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "803bed2520b695e7e19cc972dd901f7f83c27607ea25a78f477095f16c72a2b7",
+      "config_sha256": "f119e129cdba7785cccc3ab0711c58478369155699928919ca3cc11ee59e2101",
+      "source_adapter_commit": "c5f5adebdbf53c107ce0142788cd920cee27e7ba",
+      "source_batch": "main_baselines_20261127_v2"
+    },
+    {
+      "key": "EviRoute",
+      "domain": "battery",
+      "method": "EviRoute",
+      "round": 2,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "e6d00ffd29629ece84a2cc2e9c1a943de9c10d40bbfd53409be3e0d7c9ef7a3b",
+      "config_sha256": "1b8bce2f9e68533bece88d608a9916af25eb212734c14f75f2e9a04976e99d72",
+      "source_adapter_commit": "c5f5adebdbf53c107ce0142788cd920cee27e7ba",
+      "source_batch": "main_baselines_20261127_v2"
+    },
+    {
+      "key": "EviRoute",
+      "domain": "battery",
+      "method": "EviRoute",
+      "round": 3,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "2e91e068940367c76ecf37e77791e6ba90f21f84e6df467b1104ad4764483adc",
+      "config_sha256": "5f7cf36b5bf672ce36c61bf7544fac7085a8f9a7b8419c1d83cdd327ef55c0ee",
+      "source_adapter_commit": "c5f5adebdbf53c107ce0142788cd920cee27e7ba",
+      "source_batch": "main_baselines_20261127_v2"
+    },
+    {
+      "key": "EviRoute",
+      "domain": "wind",
+      "method": "EviRoute",
+      "round": 1,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "87825a21dd36ef363e6c8ea25b37b7573f3421236403628cb8d620ae8149bf61",
+      "config_sha256": "1bda762c75e4b875ef299c589b29e004435112c77209d8ff846158fa149c246f",
+      "source_adapter_commit": "c5f5adebdbf53c107ce0142788cd920cee27e7ba",
+      "source_batch": "main_baselines_20261127_v2"
+    },
+    {
+      "key": "EviRoute",
+      "domain": "wind",
+      "method": "EviRoute",
+      "round": 2,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "a47115181173e7265b92c04c842a536bf061f21f44103af2d892492f6624c331",
+      "config_sha256": "0b5eca8c9dfb6e21795209a7e319d962b9927f9e18900cc74efc09983a114b51",
+      "source_adapter_commit": "c5f5adebdbf53c107ce0142788cd920cee27e7ba",
+      "source_batch": "main_baselines_20261127_v2"
+    },
+    {
+      "key": "EviRoute",
+      "domain": "wind",
+      "method": "EviRoute",
+      "round": 3,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "343363ab9c0c902366ade4eba870db0f88184d6c4848c917c08a60eed6475dca",
+      "config_sha256": "1857d833e6b8ef6938d8d96c21dbbdf69ba86478082cadcba57fec20745cea9b",
+      "source_adapter_commit": "c5f5adebdbf53c107ce0142788cd920cee27e7ba",
+      "source_batch": "main_baselines_20261127_v2"
+    },
+    {
+      "key": "LightRAG",
+      "domain": "battery",
+      "method": "LightRAG",
+      "round": 1,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "42d0f7639a0602c61e5b6d9032d58dc958e8797003154f5604bf3806d936ea69",
+      "config_sha256": "f360ef4d6f41fadc7823f20ed64dc8c81368ed3b6d24a491d9577f666aab405c",
+      "source_adapter_commit": "e1da78f27e2d2e6e793e099215ef09df8d8d39d2",
+      "source_batch": "main_baselines_20261127_v4"
+    },
+    {
+      "key": "LightRAG",
+      "domain": "battery",
+      "method": "LightRAG",
+      "round": 2,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "ff1c301dde7072254cf0660cbb7879bd6710c589c8178b716c26ecd5fbabc83d",
+      "config_sha256": "95f8d989ab5b8d339c0edb0f07fa6afc99091eb6db8ba403c44d9e82642b3e91",
+      "source_adapter_commit": "e1da78f27e2d2e6e793e099215ef09df8d8d39d2",
+      "source_batch": "main_baselines_20261127_v4"
+    },
+    {
+      "key": "LightRAG",
+      "domain": "battery",
+      "method": "LightRAG",
+      "round": 3,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "b8fd695f3c430fc5f8779a8640dc53b24e58d82b2e49d4f872ba7b4f4dc9c8b6",
+      "config_sha256": "af440e002402f0267c3604614b675ad462279b180e05e18367af420a204c05cb",
+      "source_adapter_commit": "e1da78f27e2d2e6e793e099215ef09df8d8d39d2",
+      "source_batch": "main_baselines_20261127_v4"
+    },
+    {
+      "key": "LightRAG",
+      "domain": "wind",
+      "method": "LightRAG",
+      "round": 1,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "4ca9442e2c33e37a5df72232c49fe9d5bd6c0ae536a25d777fcbda614c6791e2",
+      "config_sha256": "b17a15c06191708f46f5b1581cf810fe3275086a8348d7caf4586cea92658627",
+      "source_adapter_commit": "e1da78f27e2d2e6e793e099215ef09df8d8d39d2",
+      "source_batch": "main_baselines_20261127_v4"
+    },
+    {
+      "key": "LightRAG",
+      "domain": "wind",
+      "method": "LightRAG",
+      "round": 2,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "794d768ce88a7a5a6407b5c5ec4130446883aa820c8ee053cb7ca376f02403d7",
+      "config_sha256": "cb77d1fde99072e1455b4c87190c1971c088f6355290dbef8232e47f41aa86c2",
+      "source_adapter_commit": "e1da78f27e2d2e6e793e099215ef09df8d8d39d2",
+      "source_batch": "main_baselines_20261127_v4"
+    },
+    {
+      "key": "LightRAG",
+      "domain": "wind",
+      "method": "LightRAG",
+      "round": 3,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "d1cad57a5bd7e15a0bef89c273ce33b0a21b779c0dc2d6fe8813ef3cea4172e2",
+      "config_sha256": "04558d49087a99e78c205507ec0c53a747eeb6650e955ebdf5b21b84631f31d9",
+      "source_adapter_commit": "e1da78f27e2d2e6e793e099215ef09df8d8d39d2",
+      "source_batch": "main_baselines_20261127_v4"
+    },
+    {
+      "key": "HippoRAG",
+      "domain": "battery",
+      "method": "HippoRAG 2",
+      "round": 1,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "6fe34bfab4b7cc53ab1db99245df5ca1372a6a814f687f0dbedae4f39c63d90c",
+      "config_sha256": "44d4de8a35d9f29b46bda833127fee5acce4bddadec48cc9e67d9c691ebf0233",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "HippoRAG",
+      "domain": "battery",
+      "method": "HippoRAG 2",
+      "round": 2,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "809ae7d1c993275dbfcd43d93602d36e126a10eaf26b6454514825abf69a2461",
+      "config_sha256": "7e1121a63973da4920e043e1c475bd31d1749f99d2bc5603269b0046a4223e27",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "HippoRAG",
+      "domain": "battery",
+      "method": "HippoRAG 2",
+      "round": 3,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "8177af4f1f9412e968a0703bad9570f7936d4602517371fcf81a1f10dd4e9cad",
+      "config_sha256": "36eead0bb9c0f312e5b492d41e1bc5128012067b2f9056c71acbc380ee28ccbc",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "HippoRAG",
+      "domain": "wind",
+      "method": "HippoRAG 2",
+      "round": 1,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "91875157c897dd654179de23de9240830a27cbbbd7c483510641031f453b55b9",
+      "config_sha256": "ff47f3c93f70952655b19c271d7a80bc97aea8017be918f73b81caaf957e88ae",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "HippoRAG",
+      "domain": "wind",
+      "method": "HippoRAG 2",
+      "round": 2,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "64047e04f9dcc3d2ffc103089e8b370a719f41bf82043da291cbb873a07fecb5",
+      "config_sha256": "8146ece91cd6ee223eabb55faed25110e241866a6792e3db1302d6d4fa3c590a",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "HippoRAG",
+      "domain": "wind",
+      "method": "HippoRAG 2",
+      "round": 3,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "35b467c9e3183544feb84aec2cdf5ed1e7b426da382b5dbd89033f1a1386c2d1",
+      "config_sha256": "a54b455d90a9e92cf4a1886c7394f293fb155e28e7d69d35793775dcdf3f10c0",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "T-RAG",
+      "domain": "battery",
+      "method": "T-RAG",
+      "round": 1,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "c008bd02b192615ff6b4427816fd8b9eb412ef4c0ffbafa2dea9a2c49af22c69",
+      "config_sha256": "bc435202a2fbf685dd468ef118190afbbeac0d5e305b7cf87fee1dcfd8da96f0",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "T-RAG",
+      "domain": "battery",
+      "method": "T-RAG",
+      "round": 2,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "b8fa1e636275becf57cef31f060a711f6487ea347db76716f01b496e517bef6d",
+      "config_sha256": "b3711c8f30e9583d6576a8039a28c35912c190173577dd7c38266049cd18c77a",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "T-RAG",
+      "domain": "battery",
+      "method": "T-RAG",
+      "round": 3,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "5bfbb9579d17234d7db1e91e2e46d281bdd9597d8d63fd8cb7d6132c360d796c",
+      "config_sha256": "8c738d1eda5d96357e7e8fbc0536c8950985e82e027c9bb8794e78a7f9df4eef",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "T-RAG",
+      "domain": "wind",
+      "method": "T-RAG",
+      "round": 1,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "0a6727d68de65f0ff28b8c62fb3590f95c7368333eec3613bf518397520b21aa",
+      "config_sha256": "75518e4470b3a8759a675b3fc45d4919bbf274f80044e4495fd01c3cd40bae34",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "T-RAG",
+      "domain": "wind",
+      "method": "T-RAG",
+      "round": 2,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "05b2067f4a90c8ce541d61da311158e3c27fa3cb9049ae112b3c911da7d4b804",
+      "config_sha256": "6a104aa2e8286fde3bd090b327079ae98a1af84698b235ad8823b0498878d459",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "T-RAG",
+      "domain": "wind",
+      "method": "T-RAG",
+      "round": 3,
+      "protocol": "uniform_v1",
+      "records": 100,
+      "prediction_sha256": "de53893ba244d4816311f381e32db04161869e072ab2624550871bd305219deb",
+      "config_sha256": "653521711a51d4e2758b4528fc5aa957e36961a73c58beaca81cc3af448afee5",
+      "source_adapter_commit": "3aaba8eec7202d24b768c4d90f3f3692bc6b6f0b",
+      "source_batch": "main_baselines_20261127_v5"
+    },
+    {
+      "key": "B5",
+      "domain": "battery",
+      "method": "KG-RAG FMEA",
+      "round": 1,
+      "protocol": "historical_unmatched",
+      "records": 100,
+      "prediction_sha256": "15c92bd24c6fd62b90f66d02721d8a4478b1e8871452f48c73f980e9b3a7977e",
+      "config_sha256": "a1c3851777c90cf432660063bc573c1f4945dd3e5b57b03eb2fcb913b0feb020"
+    },
+    {
+      "key": "B5",
+      "domain": "battery",
+      "method": "KG-RAG FMEA",
+      "round": 2,
+      "protocol": "historical_unmatched",
+      "records": 100,
+      "prediction_sha256": "606a6f6d76eee75682bad0122f22111bf952617267ca69a05bf676c5fcfc0818",
+      "config_sha256": "a1c3851777c90cf432660063bc573c1f4945dd3e5b57b03eb2fcb913b0feb020"
+    },
+    {
+      "key": "B5",
+      "domain": "battery",
+      "method": "KG-RAG FMEA",
+      "round": 3,
+      "protocol": "historical_unmatched",
+      "records": 100,
+      "prediction_sha256": "fe3fe1e411015ff6b8a5687ab6cbaaeda632277bf1eb136338e8f640ace8e1d2",
+      "config_sha256": "a1c3851777c90cf432660063bc573c1f4945dd3e5b57b03eb2fcb913b0feb020"
+    },
+    {
+      "key": "B5",
+      "domain": "wind",
+      "method": "KG-RAG FMEA",
+      "round": 1,
+      "protocol": "historical_unmatched",
+      "records": 100,
+      "prediction_sha256": "f740fb84c349a871449b1ce6e54b0006d2b50be8403737b4f30c4d36c5946585",
+      "config_sha256": "9c077125d16263d92bb4158ead02bb2aaac68b7f184f79f99f7a33bb5a84bcb9"
+    },
+    {
+      "key": "B5",
+      "domain": "wind",
+      "method": "KG-RAG FMEA",
+      "round": 2,
+      "protocol": "historical_unmatched",
+      "records": 100,
+      "prediction_sha256": "2f0063d5d1b0984f40a29b41b54af53550adc583d600edd7048edf0145acdfd8",
+      "config_sha256": "9c077125d16263d92bb4158ead02bb2aaac68b7f184f79f99f7a33bb5a84bcb9"
+    },
+    {
+      "key": "B5",
+      "domain": "wind",
+      "method": "KG-RAG FMEA",
+      "round": 3,
+      "protocol": "historical_unmatched",
+      "records": 100,
+      "prediction_sha256": "4519dcf812c770be1ed2af22522dea6471cfb5bdd7a0e7762f4e503782acdd95",
+      "config_sha256": "9c077125d16263d92bb4158ead02bb2aaac68b7f184f79f99f7a33bb5a84bcb9"
+    }
+  ],
+  "upstream": {
+    "HippoRAG": {
+      "url": "https://github.com/OSU-NLP-Group/HippoRAG.git",
+      "commit": "d5c8329422e0a0b834a15874545cb6a74b4f9b26"
+    },
+    "LightRAG": {
+      "url": "https://github.com/HKUDS/LightRAG.git",
+      "commit": "287fefc85e2d1e739940948ce2a9cb4a0d48f08a"
+    },
+    "T-RAG": {
+      "url": "https://github.com/jiaruzouu/T-RAG.git",
+      "commit": "a156dc321e721b6f6c8018c5d48eb367c4d9f83a"
+    }
+  }
+}

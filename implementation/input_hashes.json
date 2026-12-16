@@ -1,0 +1,23 @@
+{
+  "prepared_data/battery/evidence_units.jsonl": "e4a838c88d0a86f8e17403e704b834d44b637cf74654f451d5871f245655365e",
+  "prepared_data/battery/hipporag_corpus.json": "20452867e5cf2e24384253950cd94aef664c42829085e9a3c4de81c566cdae0c",
+  "prepared_data/battery/hipporag_provenance.json": "c50d7443181370753524d63b957a54d8409e94372b614ab50872dc62554c9f8e",
+  "prepared_data/battery/hipporag_queries.json": "06a72d86ba9339439e43e78bedd71a2b2dc271d71e0b00cd48ec67547b81a95c",
+  "prepared_data/battery/lightrag_documents.jsonl": "71224e1393634546356628d46a0f6bb8dd0cd52717107d7fb2cf878bae391683",
+  "prepared_data/battery/lightrag_provenance.json": "c50d7443181370753524d63b957a54d8409e94372b614ab50872dc62554c9f8e",
+  "prepared_data/battery/trag_provenance.json": "286c4b33ac5d3462da5742647bebcff89f9d1637ff9f66a3923d0be1c2a3db70",
+  "prepared_data/battery/trag_questions.jsonl": "88eabb7f4354eb87c9249068ee42d7a77f4e4252300d050cd5f93040f52a687e",
+  "prepared_data/battery/trag_tables/table.json": "f37c0fb0bbf28b46a85871a1e7e7089894d829a64d532f619d01474375803eda",
+  "prepared_data/wind/evidence_units.jsonl": "2d03914c63424bee6119f50e254ddd1293f19119b17d4b93ef7ad9267c980262",
+  "prepared_data/wind/hipporag_corpus.json": "d54003b3d8cff21df0c8e70da8c5fb68edf2c0d50826e266a963dbc37125b35c",
+  "prepared_data/wind/hipporag_provenance.json": "945b3030d89f7616ab4fbe11b5179e614ca0c554ddfd1b3cc02016116b6289e1",
+  "prepared_data/wind/hipporag_queries.json": "bd91f3d46ad47939f8befaca3bfe51bc60eadc6ed2fca3eddec0c3999709dd2a",
+  "prepared_data/wind/lightrag_documents.jsonl": "70e61de03bf7de5877817936792a9b69d9f15d1a70ad11b648e1943104ff9271",
+  "prepared_data/wind/lightrag_provenance.json": "945b3030d89f7616ab4fbe11b5179e614ca0c554ddfd1b3cc02016116b6289e1",
+  "prepared_data/wind/trag_provenance.json": "1abd665e282d60129db2ba3c880fa6407395095c9763c743dff6bb0f9b22a950",
+  "prepared_data/wind/trag_questions.jsonl": "6a4088377d58dfe3293479c47e785f04338bf41562678a2563e145940becb427",
+  "prepared_data/wind/trag_tables/table.json": "20b2ef6ac763f2a2bbbfd3de1c3c78dd3241d0e5a191006b4c9ae09fdb90db0d",
+  "compat_v2/models/qwen2.5_tokenizer/tokenizer.json": "c48191bd883ff86c7a7df84b7b2318ea7155a0a66303fef7110fbd2a65d35a9c",
+  "compat_v2/snapshots/materialized_v2/battery-base-v1.json": "2914109b40f9c9ee6679aad46c9f3eb28ddbf024909d54c0212972c1920d93f3",
+  "compat_v2/snapshots/materialized_v2/wind-base-v1.json": "0d6f6c4925d56ffe7c12df30f53c0f671e10c3fab27d4e680a061481d722b0eb"
+}

@@ -1,0 +1,11 @@
+﻿domain,method,protocol,compatible_fidelity_mean,strict_canonical_support_mean,unverified_derivations,note
+battery,KG-RAG FMEA,historical_unmatched,0.7091666666666666,0.7091666666666666,0,Structured-claim audit only; not full-text semantic entailment or a new human review.
+battery,LightRAG,uniform_v1,0.845,0.915,0,Structured-claim audit only; not full-text semantic entailment or a new human review.
+battery,HippoRAG 2,uniform_v1,0.4725,0.5825,0,Structured-claim audit only; not full-text semantic entailment or a new human review.
+battery,T-RAG,uniform_v1,1.0,1.0,0,Structured-claim audit only; not full-text semantic entailment or a new human review.
+battery,EviRoute,uniform_v1,0.920521978021978,1.0,0,Structured-claim audit only; not full-text semantic entailment or a new human review.
+wind,KG-RAG FMEA,historical_unmatched,0.6171666666666666,0.6271666666666667,0,Structured-claim audit only; not full-text semantic entailment or a new human review.
+wind,LightRAG,uniform_v1,0.7066666666666667,0.7891666666666667,0,Structured-claim audit only; not full-text semantic entailment or a new human review.
+wind,HippoRAG 2,uniform_v1,0.351,0.536,0,Structured-claim audit only; not full-text semantic entailment or a new human review.
+wind,T-RAG,uniform_v1,0.9323333333333333,0.992,0,Structured-claim audit only; not full-text semantic entailment or a new human review.
+wind,EviRoute,uniform_v1,0.8619518383320179,1.0,0,Structured-claim audit only; not full-text semantic entailment or a new human review.

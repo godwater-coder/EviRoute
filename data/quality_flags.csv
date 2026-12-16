@@ -1,0 +1,11 @@
+﻿duplicate_group_id,domain,question,qids,duplicate_count,gold_conflict,clean_release_action
+DUP-001,lithium_iron_phosphate_battery_dfmea,"Which failure modes have a severity score below 6, and what are their values?",E3-BATTERY-022;E3-BATTERY-026,2,false,keep_first
+DUP-002,lithium_iron_phosphate_battery_dfmea,"Which failure modes have a occurrence score above 4, and what are their values?",E3-BATTERY-023;E3-BATTERY-031,2,false,keep_first
+DUP-003,lithium_iron_phosphate_battery_dfmea,"Which failure modes have a detectability score below 6, and what are their values?",E3-BATTERY-028;E3-BATTERY-032,2,false,keep_first
+DUP-004,lithium_iron_phosphate_battery_dfmea,Which supplier manufactured the failed component?,E3-BATTERY-079;E3-BATTERY-CTRL-11,2,false,keep_first
+DUP-005,lithium_iron_phosphate_battery_dfmea,What is the live temperature of the equipment right now?,E3-BATTERY-080;E3-BATTERY-CTRL-12,2,false,keep_first
+DUP-006,floating_offshore_wind_fmea,"Which failure modes have a occurrence score above 3, and what are their values?",E3-WIND-023;E3-WIND-027;E3-WIND-031,3,false,keep_first
+DUP-007,floating_offshore_wind_fmea,"An engineer observes Cracks. What could cause it, what effect can it have, and what action is supported by the records?",E3-WIND-068;E3-WIND-069;E3-WIND-070,3,true,exclude_all
+DUP-008,floating_offshore_wind_fmea,"The tower is showing cracks. What could be causing it, and what should the engineer do?",E3-WIND-071;E3-WIND-072;E3-WIND-073,3,true,exclude_all
+DUP-009,floating_offshore_wind_fmea,Which supplier manufactured the failed component?,E3-WIND-079;E3-WIND-CTRL-11,2,false,keep_first
+DUP-010,floating_offshore_wind_fmea,What is the live temperature of the equipment right now?,E3-WIND-080;E3-WIND-CTRL-12,2,false,keep_first

@@ -1,0 +1,16 @@
+{
+  "context_limit": 32768,
+  "embedding_backend": "Ollama CPU",
+  "embedding_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+  "embedding_model": "bge-m3",
+  "embedding_options": {
+    "num_ctx": 8192,
+    "num_gpu": 0,
+    "num_thread": 4
+  },
+  "generation_backend": "Ollama GPU",
+  "max_new_tokens": 2048,
+  "model": "qwen2.5:7b",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "temperature": 0
+}

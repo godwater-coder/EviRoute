@@ -1,0 +1,14 @@
+{
+  "adapters/baseline_common.py": "40db380a2d8f0e2ff1825dddb32598523e4f31cd681579e9fac868155629cb08",
+  "adapters/execution_contract.py": "83fcad1306d6e88bca3632ecd182ee910c1a3684a727f5209136b86ea0cfb9e7",
+  "adapters/run_eviroute_uniform.py": "490b67d4bd9cca2e5789eb633ba683acdfdc439bf2cc621d60bc6aa67814ff14",
+  "adapters/run_hipporag.py": "bffca1bfad1c53972a024301aa152b326c691f830f9289f4eb65f3abe7ca16fa",
+  "adapters/run_lightrag.py": "f86ecfb1d1f1686ecd0d6eb8922787c49c12a3313645cfa82b7c4fe5609daa75",
+  "adapters/run_trag.py": "53a71589baf900e97e88143d55d64b0ea97ce232a61c0a8bb7146209449f055b",
+  "adapters/lightrag_binding.py": "23dec90703bd4655b6eaf45b508f4612950a9aa19b105d27e19ba2afcef98b34",
+  "adapters/lightrag_context_budget.py": "1fd897386e56224156f447faddffc98bd0d3e53813096b9a244c178aa5fe0512",
+  "adapters/ollama_openai_bridge.py": "383ce68c15afa1a52ccf42f0419b42fca77b76fb9c0798a2464b7bf657007d0d",
+  "adapters/prepare_data.py": "dfa12390102d931604eaf3fd28ad6675ba150cf1055b09f0ad3c8a3ac88655ca",
+  "runtime/experiment3_runtime.py": "e5932b66171ac1d4e952572f70f51ab5586c05ff7ca6cbb5631dfd027abc4fde",
+  "compat_v2/tools/prereq_runtime_v1.py": "0d872483ed5f7591c58afe91c6800485f39971df05ff60b35f06b72e062a9219"
+}
