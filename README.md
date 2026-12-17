@@ -30,7 +30,7 @@ Each domain has 100 fixed question IDs and three rounds per method. The two doma
 
 [Main results](results/main_comparison.csv) · [Runs](results/per_round.csv) · [Question types](results/per_type.csv) · [Paired intervals](results/paired_confidence_intervals.csv)
 
-The uniform protocol uses Qwen2.5 7B, BGE-M3, temperature 0 and a final budget of five atomic evidence units. The selection manifest retains complete runs for EviRoute (v2), LightRAG (v4), HippoRAG 2 and T-RAG (v5). KG-RAG FMEA uses the project's schema adaptation and 600 earlier observations under a different protocol. Interpret those differences descriptively. The historical records include 180 clarification or abstention responses with empty answer text.
+The uniform protocol uses Qwen2.5 7B, BGE-M3, temperature 0 and a final budget of five atomic evidence units. The selection manifest retains complete runs for EviRoute (v2), LightRAG (v4), HippoRAG 2 and T-RAG (v5). KG-RAG FMEA uses the project's schema adaptation and 600 earlier observations under a different protocol. Interpret those differences descriptively.
 
 ## Component analysis
 
@@ -47,7 +47,7 @@ These runs use a distinct evidence protocol. In 330 of 600 full-system ablation 
 
 ## Data and scoring
 
-- [Battery questions](data/battery/questions.jsonl) and [wind questions](data/wind/questions.jsonl) contain no gold answers. Use the question ID as the key. Ten prompt groups repeat. Wind IDs 068–070 and 071–073 have different reference answers within each group. [Quality flags](data/quality_flags.csv) document these cases. Scores retain every original ID.
+- [Battery questions](data/battery/questions.jsonl) and [wind questions](data/wind/questions.jsonl) contain no gold answers. Use the question ID as the key. Scores retain every original ID.
 - Accuracy requires the correct response state and matching structured claims for answered items. Recall uses the best coverage among alternative reference sets. Misanswer rate uses only the 25 control questions per domain.
 - The original fidelity scorer gives full credit for empty claims and accepts declared derivations unless the surface check fails. See the [stricter supplement](results/strict_support_supplement.csv). T-RAG achieves higher fidelity than EviRoute.
 - Paired bootstrap intervals resample question IDs after averaging three rounds, with 2,000 draws and seed 20261127.
